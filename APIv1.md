@@ -42,4 +42,4 @@ API-ключ можно создать в профиле, раздел API-кл�
 - [Trade](https://github.com/wexdevcommunity/documentation/wiki/Trade) - Основной метод используя который можно создавать ордера и торговать на бирже.
 - [TradeHistory](https://github.com/wexdevcommunity/documentation/wiki/TradeHistory) - Возвращает историю сделок.
 - [TransHistory](https://github.com/wexdevcommunity/documentation/wiki/TransHistory) - Возвращает историю транзакций.
-- [WithdrawCoin](https://github.com/WEXnz/wexapidoc/tree/master/ru/apiv1/WithdrawCoin.md) - Метод предназначен для вывода криптовалюты.
+- [WithdrawCoin](https://github.com/wexdevcommunity/documentation/wiki/WithdrawCoin) - Метод предназначен для вывода криптовалюты.
