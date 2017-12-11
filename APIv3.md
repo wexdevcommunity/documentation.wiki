@@ -22,4 +22,4 @@ https://wex.nz/api/3/ticker/btc_usd-btc_btc?ignore_invalid=1
 - [trade](https://github.com/wexdevcommunity/documentation/wiki/APIv3-trades) - Данный метод предоставляет информацию о последних сделках.
 - [depth](https://github.com/wexdevcommunity/documentation/wiki/APIv3-depth) - Данный метод предоставляет информацию о активных ордерах пары.
 - [ticker](https://github.com/wexdevcommunity/documentation/wiki/APIv3-ticker) - Данный метод предоставляет всю информацию о торгах по паре
-- [info](https://github.com/WEXnz/wexapidoc/tree/master/ru/apiv3/info.md) - Данный метод предоставляет всю информацию о текущих активных парах
+- [info](https://github.com/wexdevcommunity/documentation/wiki/APIv3-info) - Данный метод предоставляет всю информацию о текущих активных парах
