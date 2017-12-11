@@ -35,7 +35,7 @@ API-ключ можно создать в профиле, раздел API-кл�
 - [ActiveOrders](https://github.com/wexdevcommunity/documentation/wiki/ActiveOrders) - Метод возращает список ваших активных ордеров.
 - [CancelOrder](https://github.com/wexdevcommunity/documentation/wiki/CancelOrder) - Метод отменяет ордер.
 - [CoinDepositAddress](https://github.com/wexdevcommunity/documentation/wiki/CoinDepositAddress) - Метод предназначен для получения депозитного адреса криптовалюты.
-- [CreateCoupon](https://github.com/WEXnz/wexapidoc/tree/master/ru/apiv1/CreateCoupon.md) - Метод предназначен для создания купонов.
+- [CreateCoupon](https://github.com/wexdevcommunity/documentation/wiki/CreateCoupon) - Метод предназначен для создания купонов.
 - [getInfo](https://github.com/WEXnz/wexapidoc/tree/master/ru/apiv1/getInfo.md) - Метод возвращает информацию о текущем балансе пользователя, привилегиях API-ключа, количество открытых ордеров и время сервера.
 - [OrderInfo](https://github.com/WEXnz/wexapidoc/tree/master/ru/apiv1/OrderInfo.md) - Метод возвращает информацию о конкретном ордере.
 - [RedeemCoupon](https://github.com/WEXnz/wexapidoc/tree/master/ru/apiv1/RedeemCoupon.md) - Метод предназначен для погашения купонов.
