@@ -8,5 +8,5 @@
 Так же не забудьте указать кластер (cluster) - eu
 
 **Методы**:
-- [trades](https://github.com/WEXnz/wexapidoc/tree/master/ru/apipush/trades.md) - На данных каналах рассылается информация о изменениях в стаканах.
+- [trades](https://github.com/wexdevcommunity/documentation/wiki/trades) - На данных каналах рассылается информация о изменениях в стаканах.
 - [depth](https://github.com/wexdevcommunity/documentation/wiki/depth) - На данных каналах рассылается информация о сделках.
