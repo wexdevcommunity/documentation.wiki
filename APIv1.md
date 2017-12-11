@@ -32,7 +32,7 @@ API-ключ можно создать в профиле, раздел API-кл�
 [Аутентификация](https://github.com/WEXnz/wexapidoc/tree/master/ru/apiv1/Auth.md)
 
 **Методы**:
-- [ActiveOrders](https://github.com/WEXnz/wexapidoc/tree/master/ru/apiv1/ActiveOrders.md) - Метод возращает список ваших активных ордеров.
+- [ActiveOrders](https://github.com/wexdevcommunity/documentation/wiki/ActiveOrders) - Метод возращает список ваших активных ордеров.
 - [CancelOrder](https://github.com/WEXnz/wexapidoc/tree/master/ru/apiv1/CancelOrder.md) - Метод отменяет ордер.
 - [CoinDepositAddress](https://github.com/WEXnz/wexapidoc/tree/master/ru/apiv1/CoinDepositAddress.md) - Метод предназначен для получения депозитного адреса криптовалюты.
 - [CreateCoupon](https://github.com/WEXnz/wexapidoc/tree/master/ru/apiv1/CreateCoupon.md) - Метод предназначен для создания купонов.
